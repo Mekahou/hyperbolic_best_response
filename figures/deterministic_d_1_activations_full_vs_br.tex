@@ -1,0 +1,13 @@
+\begin{table}[H]
+	\centering
+	\begin{tabular}{lccc}
+		\toprule
+		Hidden activation & tanh & sigmoid & SiLU \\
+		\midrule
+		Best-response gradient & $25/25$ & $25/25$ & $25/25$ \\
+		Full gradient          & $13/25$ & $0/25$ & $0/25$ \\
+		\bottomrule
+	\end{tabular}
+	\caption{Success rate of the two gradients at $d = 1$ and $\beta = 0.5$, width $128$, by hidden activation. A seed succeeds if the maximum relative error of its policy against the closed form on the test grid is below $5$ percent.}
+	\label{tab:activation}
+\end{table}

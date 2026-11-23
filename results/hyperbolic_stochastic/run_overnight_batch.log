@@ -1,0 +1,217 @@
+[09-30 00:17:22] === START overnight batch ===
+[09-30 00:17:22] Fig 12: stoch d=1 beta=0.75
+25 jobs to run, 8 workers, writing /home/mahdiebk/projects/hyperbolic_BR/experiments_parallel/../results/hyperbolic_stochastic/stochastic_summary_d_1_beta075_br.csv
+br   seed  0  converged   epochs  14026  loss 1.00e-07  rel err max 1.43e-03  596.2s
+br   seed  2  converged   epochs  14681  loss 1.00e-07  rel err max 1.68e-03  621.3s
+br   seed  7  converged   epochs  14923  loss 9.99e-08  rel err max 1.36e-03  643.3s
+br   seed  6  converged   epochs  13991  loss 1.00e-07  rel err max 1.32e-03  738.3s
+br   seed  4  converged   epochs  14413  loss 9.97e-08  rel err max 1.74e-03  757.1s
+br   seed  5  converged   epochs  15745  loss 1.00e-07  rel err max 1.40e-03  858.5s
+br   seed  3  converged   epochs  16959  loss 1.00e-07  rel err max 1.55e-03  858.6s
+br   seed  1  converged   epochs  18446  loss 1.00e-07  rel err max 1.45e-03  935.7s
+br   seed  9  converged   epochs  17535  loss 9.98e-08  rel err max 1.39e-03  948.5s
+br   seed 14  converged   epochs  12674  loss 1.00e-07  rel err max 1.79e-03  846.3s
+br   seed  8  converged   epochs  17388  loss 1.00e-07  rel err max 1.51e-03  1120.4s
+br   seed 10  converged   epochs  16331  loss 1.00e-07  rel err max 1.41e-03  1109.9s
+br   seed 11  converged   epochs  15082  loss 9.95e-08  rel err max 2.39e-03  1039.8s
+br   seed 12  converged   epochs  14597  loss 1.00e-07  rel err max 1.55e-03  1028.3s
+br   seed 13  converged   epochs  15912  loss 9.99e-08  rel err max 1.57e-03  1173.0s
+br   seed 15  converged   epochs  16422  loss 1.00e-07  rel err max 1.53e-03  1101.2s
+br   seed 16  converged   epochs  15939  loss 1.00e-07  rel err max 1.66e-03  1022.6s
+br   seed 20  converged   epochs  15480  loss 1.00e-07  rel err max 1.51e-03  896.6s
+br   seed 18  converged   epochs  19565  loss 1.00e-07  rel err max 1.46e-03  976.8s
+br   seed 19  converged   epochs  15367  loss 1.00e-07  rel err max 1.41e-03  958.3s
+br   seed 21  converged   epochs  15181  loss 9.83e-08  rel err max 1.76e-03  931.4s
+br   seed 17  converged   epochs  15697  loss 9.99e-08  rel err max 1.33e-03  1014.5s
+br   seed 22  converged   epochs  14944  loss 1.00e-07  rel err max 1.54e-03  753.9s
+br   seed 23  converged   epochs  16613  loss 1.00e-07  rel err max 1.46e-03  777.9s
+br   seed 24  converged   epochs  12552  loss 1.00e-07  rel err max 1.83e-03  256.6s
+d = 1, beta = 0.75: wrote figures/stochastic_d_1_beta075_br.pdf
+[09-30 01:05:02] Fig 13: stoch d=1 beta=0.25
+25 jobs to run, 8 workers, writing /home/mahdiebk/projects/hyperbolic_BR/experiments_parallel/../results/hyperbolic_stochastic/stochastic_summary_d_1_beta025_br.csv
+br   seed  7  converged   epochs  12683  loss 9.94e-08  rel err max 4.24e-03  587.0s
+br   seed  0  converged   epochs  14830  loss 9.99e-08  rel err max 5.99e-03  711.7s
+br   seed  5  converged   epochs  13813  loss 1.00e-07  rel err max 5.84e-03  717.0s
+br   seed  6  converged   epochs  14738  loss 1.00e-07  rel err max 5.43e-03  753.9s
+br   seed  1  converged   epochs  15958  loss 1.00e-07  rel err max 5.90e-03  762.6s
+br   seed  2  converged   epochs  15916  loss 1.00e-07  rel err max 5.42e-03  779.2s
+br   seed  4  converged   epochs  16616  loss 1.00e-07  rel err max 5.16e-03  811.2s
+br   seed  3  converged   epochs  17364  loss 9.97e-08  rel err max 6.86e-03  895.8s
+br   seed  9  converged   epochs  17306  loss 1.00e-07  rel err max 5.04e-03  765.0s
+br   seed 12  converged   epochs  18737  loss 1.00e-07  rel err max 6.48e-03  751.6s
+br   seed  8  converged   epochs  14687  loss 1.00e-07  rel err max 6.10e-03  937.1s
+br   seed 14  converged   epochs  17292  loss 1.00e-07  rel err max 6.15e-03  716.4s
+br   seed 11  converged   epochs  15717  loss 1.00e-07  rel err max 5.56e-03  840.7s
+br   seed 13  converged   epochs  16786  loss 1.00e-07  rel err max 5.97e-03  829.0s
+br   seed 10  converged   epochs  16292  loss 1.00e-07  rel err max 5.56e-03  952.1s
+br   seed 15  converged   epochs  15779  loss 1.00e-07  rel err max 5.94e-03  865.1s
+br   seed 21  converged   epochs  13466  loss 1.00e-07  rel err max 6.18e-03  535.6s
+br   seed 17  converged   epochs  14053  loss 1.00e-07  rel err max 5.03e-03  754.4s
+br   seed 16  converged   epochs  16271  loss 1.00e-07  rel err max 4.95e-03  819.9s
+br   seed 20  converged   epochs  16648  loss 1.00e-07  rel err max 7.85e-03  706.8s
+br   seed 19  converged   epochs  17959  loss 1.00e-07  rel err max 6.00e-03  835.5s
+br   seed 18  converged   epochs  14878  loss 1.00e-07  rel err max 5.29e-03  840.1s
+br   seed 23  converged   epochs  15834  loss 1.00e-07  rel err max 6.04e-03  643.2s
+br   seed 22  converged   epochs  16723  loss 1.00e-07  rel err max 5.89e-03  756.6s
+br   seed 24  converged   epochs  17869  loss 1.00e-07  rel err max 6.30e-03  461.5s
+d = 1, beta = 0.25: wrote figures/stochastic_d_1_beta025_br.pdf
+[09-30 01:48:41] Fig 14: stoch d=0.1 beta=0.75
+25 jobs to run, 8 workers, writing /home/mahdiebk/projects/hyperbolic_BR/experiments_parallel/../results/hyperbolic_stochastic/stochastic_summary_d_01_beta075_br.csv
+br   seed  4  converged   epochs  14227  loss 9.99e-08  resid max 3.40e-03  497.5s
+br   seed  1  converged   epochs  12880  loss 1.00e-07  resid max 3.54e-03  565.3s
+br   seed  0  converged   epochs  16139  loss 9.98e-08  resid max 3.37e-03  663.6s
+br   seed  5  converged   epochs  14147  loss 9.97e-08  resid max 3.72e-03  713.7s
+br   seed  3  converged   epochs  14212  loss 1.00e-07  resid max 3.40e-03  807.7s
+br   seed  2  converged   epochs  18136  loss 9.92e-08  resid max 2.51e-03  848.8s
+br   seed  7  converged   epochs  14677  loss 9.21e-08  resid max 2.92e-03  892.8s
+br   seed  6  converged   epochs  17616  loss 9.85e-08  resid max 3.09e-03  942.6s
+br   seed  9  converged   epochs  13865  loss 9.98e-08  resid max 3.51e-03  654.4s
+br   seed 11  converged   epochs  15402  loss 9.73e-08  resid max 3.62e-03  529.8s
+br   seed 10  converged   epochs  13775  loss 1.00e-07  resid max 3.47e-03  584.9s
+br   seed 12  converged   epochs  15529  loss 9.99e-08  resid max 3.07e-03  555.5s
+br   seed  8  converged   epochs  16175  loss 1.00e-07  resid max 2.71e-03  899.1s
+br   seed 13  converged   epochs  16129  loss 9.98e-08  resid max 3.38e-03  737.2s
+br   seed 14  converged   epochs  13711  loss 9.90e-08  resid max 3.50e-03  748.5s
+br   seed 15  converged   epochs  11961  loss 1.00e-07  resid max 2.99e-03  742.3s
+br   seed 18  converged   epochs  17197  loss 9.94e-08  resid max 2.64e-03  704.5s
+br   seed 17  converged   epochs  13414  loss 1.00e-07  resid max 3.35e-03  718.4s
+br   seed 19  converged   epochs  17223  loss 9.54e-08  resid max 2.94e-03  638.0s
+br   seed 16  converged   epochs  13583  loss 1.00e-07  resid max 3.41e-03  789.1s
+br   seed 20  converged   epochs  13721  loss 1.00e-07  resid max 3.13e-03  721.6s
+br   seed 22  converged   epochs  14540  loss 9.97e-08  resid max 3.50e-03  503.2s
+br   seed 21  converged   epochs  15867  loss 9.95e-08  resid max 2.62e-03  565.9s
+br   seed 23  converged   epochs  13205  loss 1.00e-07  resid max 3.45e-03  537.4s
+br   seed 24  converged   epochs  16883  loss 9.77e-08  resid max 2.98e-03  395.6s
+d = 0.1, beta = 0.75: wrote figures/stochastic_d_01_beta075_br.pdf
+[09-30 02:28:05] Fig 6: depreciation sweep (100 jobs)
+100 jobs to run, 8 workers
+d 0.9 seed  0  max_epochs  epochs  20001  loss 1.15e-06  resid max 2.86e-03  685.7s
+d 0.9 seed  2  max_epochs  epochs  20001  loss 1.41e-06  resid max 3.25e-03  751.9s
+d 0.9 seed  3  max_epochs  epochs  20001  loss 6.47e-07  resid max 1.59e-03  752.9s
+d 0.9 seed  6  max_epochs  epochs  20001  loss 2.10e-06  resid max 2.50e-03  760.7s
+d 0.9 seed  5  max_epochs  epochs  20001  loss 6.99e-07  resid max 2.14e-03  785.1s
+d 0.9 seed  7  max_epochs  epochs  20001  loss 8.65e-07  resid max 2.32e-03  799.9s
+d 0.9 seed  1  max_epochs  epochs  20001  loss 3.28e-06  resid max 4.38e-03  834.8s
+d 0.9 seed  4  max_epochs  epochs  20001  loss 9.90e-07  resid max 2.28e-03  840.9s
+d 0.9 seed  8  max_epochs  epochs  20001  loss 7.77e-07  resid max 2.35e-03  732.8s
+d 0.9 seed  9  max_epochs  epochs  20001  loss 8.63e-07  resid max 2.25e-03  729.9s
+d 0.9 seed 11  max_epochs  epochs  20001  loss 8.29e-07  resid max 2.09e-03  756.0s
+d 0.9 seed 10  max_epochs  epochs  20001  loss 9.03e-07  resid max 2.16e-03  765.5s
+d 0.9 seed 15  max_epochs  epochs  20001  loss 7.52e-07  resid max 2.31e-03  712.9s
+d 0.9 seed 12  max_epochs  epochs  20001  loss 1.26e-06  resid max 2.77e-03  786.3s
+d 0.9 seed 13  max_epochs  epochs  20001  loss 9.70e-07  resid max 2.33e-03  788.3s
+d 0.9 seed 14  max_epochs  epochs  20001  loss 2.21e-06  resid max 3.22e-03  792.1s
+d 0.9 seed 18  max_epochs  epochs  20001  loss 1.27e-06  resid max 2.86e-03  650.1s
+d 0.9 seed 16  max_epochs  epochs  20001  loss 1.03e-06  resid max 2.39e-03  794.0s
+d 0.9 seed 17  max_epochs  epochs  20001  loss 1.02e-06  resid max 2.36e-03  745.7s
+d 0.9 seed 20  max_epochs  epochs  20001  loss 6.04e-07  resid max 1.68e-03  680.3s
+d 0.9 seed 19  max_epochs  epochs  20001  loss 1.03e-06  resid max 2.32e-03  750.7s
+d 0.9 seed 21  max_epochs  epochs  20001  loss 1.11e-06  resid max 2.16e-03  810.1s
+d 0.9 seed 22  max_epochs  epochs  20001  loss 6.86e-07  resid max 2.13e-03  802.9s
+d 0.9 seed 23  max_epochs  epochs  20001  loss 1.18e-06  resid max 2.54e-03  813.4s
+d 0.9 seed 24  max_epochs  epochs  20001  loss 4.35e-06  resid max 5.24e-03  631.7s
+d 0.7 seed  1  max_epochs  epochs  20001  loss 1.05e-06  resid max 2.49e-03  740.3s
+d 0.7 seed  0  max_epochs  epochs  20001  loss 8.82e-07  resid max 2.34e-03  795.6s
+d 0.7 seed  2  max_epochs  epochs  20001  loss 1.12e-06  resid max 2.76e-03  789.9s
+d 0.7 seed  3  max_epochs  epochs  20001  loss 6.56e-07  resid max 1.76e-03  788.2s
+d 0.7 seed  5  max_epochs  epochs  20001  loss 7.57e-07  resid max 2.25e-03  709.6s
+d 0.7 seed  4  max_epochs  epochs  20001  loss 7.65e-07  resid max 2.22e-03  777.8s
+d 0.7 seed  6  max_epochs  epochs  20001  loss 7.04e-07  resid max 2.16e-03  769.4s
+d 0.7 seed  7  max_epochs  epochs  20001  loss 8.00e-07  resid max 2.27e-03  622.0s
+d 0.7 seed 10  max_epochs  epochs  20001  loss 7.14e-07  resid max 1.97e-03  664.3s
+d 0.7 seed  9  max_epochs  epochs  20001  loss 7.49e-07  resid max 2.21e-03  785.5s
+d 0.7 seed 11  max_epochs  epochs  20001  loss 7.45e-07  resid max 2.16e-03  780.9s
+d 0.7 seed 12  max_epochs  epochs  20001  loss 1.04e-06  resid max 2.52e-03  738.4s
+d 0.7 seed 13  max_epochs  epochs  20001  loss 7.25e-07  resid max 2.03e-03  779.5s
+d 0.7 seed 14  max_epochs  epochs  20001  loss 5.31e-07  resid max 1.74e-03  781.9s
+d 0.7 seed 15  max_epochs  epochs  20001  loss 8.67e-07  resid max 2.72e-03  652.4s
+d 0.7 seed 16  max_epochs  epochs  20001  loss 7.96e-07  resid max 2.24e-03  629.8s
+d 0.7 seed  8  max_epochs  epochs  20001  loss 6.99e-07  resid max 1.88e-03  1436.1s
+d 0.7 seed 17  max_epochs  epochs  20001  loss 7.11e-07  resid max 1.94e-03  783.6s
+d 0.7 seed 19  max_epochs  epochs  20001  loss 8.22e-07  resid max 2.45e-03  774.4s
+d 0.7 seed 18  max_epochs  epochs  20001  loss 8.00e-07  resid max 2.51e-03  782.2s
+d 0.7 seed 20  max_epochs  epochs  20001  loss 6.58e-07  resid max 1.84e-03  760.0s
+d 0.7 seed 22  max_epochs  epochs  20001  loss 6.15e-07  resid max 2.06e-03  648.1s
+d 0.7 seed 21  max_epochs  epochs  20001  loss 9.61e-07  resid max 2.10e-03  771.9s
+d 0.7 seed 23  max_epochs  epochs  20001  loss 7.73e-07  resid max 1.99e-03  640.8s
+d 0.7 seed 24  max_epochs  epochs  20001  loss 9.92e-07  resid max 2.32e-03  735.4s
+d 0.5 seed  0  max_epochs  epochs  20001  loss 6.09e-07  resid max 1.73e-03  771.2s
+d 0.5 seed  1  max_epochs  epochs  20001  loss 5.19e-07  resid max 1.96e-03  768.0s
+d 0.5 seed  2  max_epochs  epochs  20001  loss 8.72e-07  resid max 2.38e-03  768.8s
+d 0.5 seed  3  max_epochs  epochs  20001  loss 5.54e-07  resid max 1.54e-03  730.6s
+d 0.5 seed  4  max_epochs  epochs  20001  loss 7.01e-07  resid max 2.14e-03  765.7s
+d 0.5 seed  5  max_epochs  epochs  20001  loss 7.02e-07  resid max 2.02e-03  751.3s
+d 0.5 seed  6  max_epochs  epochs  20001  loss 6.41e-07  resid max 2.15e-03  750.9s
+d 0.5 seed  7  max_epochs  epochs  20001  loss 5.54e-07  resid max 1.63e-03  730.4s
+d 0.5 seed  8  max_epochs  epochs  20001  loss 4.28e-07  resid max 1.68e-03  782.5s
+d 0.5 seed 10  max_epochs  epochs  20001  loss 5.43e-07  resid max 1.66e-03  766.6s
+d 0.5 seed  9  max_epochs  epochs  20001  loss 4.65e-07  resid max 1.86e-03  781.5s
+d 0.5 seed 11  max_epochs  epochs  20001  loss 8.38e-07  resid max 1.97e-03  735.0s
+d 0.5 seed 13  max_epochs  epochs  20001  loss 7.55e-07  resid max 1.68e-03  735.2s
+d 0.5 seed 12  max_epochs  epochs  20001  loss 7.71e-07  resid max 2.20e-03  780.3s
+d 0.5 seed 14  max_epochs  epochs  20001  loss 4.63e-07  resid max 1.49e-03  659.4s
+d 0.5 seed 15  max_epochs  epochs  20001  loss 1.12e-06  resid max 2.65e-03  745.6s
+d 0.5 seed 19  max_epochs  epochs  20001  loss 5.84e-07  resid max 1.83e-03  733.0s
+d 0.5 seed 16  max_epochs  epochs  20001  loss 5.28e-07  resid max 1.78e-03  775.9s
+d 0.5 seed 21  max_epochs  epochs  20001  loss 6.55e-07  resid max 1.78e-03  655.8s
+d 0.5 seed 17  max_epochs  epochs  20001  loss 4.49e-07  resid max 1.59e-03  773.7s
+d 0.5 seed 18  max_epochs  epochs  20001  loss 5.85e-07  resid max 1.61e-03  769.9s
+d 0.5 seed 20  max_epochs  epochs  20001  loss 6.01e-07  resid max 1.71e-03  734.4s
+d 0.5 seed 22  max_epochs  epochs  20001  loss 5.32e-07  resid max 1.84e-03  668.6s
+d 0.5 seed 23  max_epochs  epochs  20001  loss 5.21e-07  resid max 1.70e-03  740.3s
+d 0.3 seed  1  max_epochs  epochs  20001  loss 4.94e-07  resid max 1.62e-03  651.2s
+d 0.5 seed 24  max_epochs  epochs  20001  loss 7.55e-07  resid max 2.04e-03  742.9s
+d 0.3 seed  5  max_epochs  epochs  20001  loss 7.34e-07  resid max 2.13e-03  627.1s
+d 0.3 seed  0  max_epochs  epochs  20001  loss 7.10e-07  resid max 2.23e-03  785.5s
+d 0.3 seed  2  max_epochs  epochs  20001  loss 1.13e-06  resid max 2.67e-03  780.3s
+d 0.3 seed  4  max_epochs  epochs  20001  loss 7.86e-07  resid max 2.19e-03  735.2s
+d 0.3 seed  3  max_epochs  epochs  20001  loss 6.34e-07  resid max 1.87e-03  785.7s
+d 0.3 seed  6  max_epochs  epochs  20001  loss 8.53e-07  resid max 2.49e-03  754.9s
+d 0.3 seed  9  max_epochs  epochs  20001  loss 5.59e-07  resid max 1.95e-03  686.3s
+d 0.3 seed  7  max_epochs  epochs  20001  loss 6.41e-07  resid max 2.14e-03  808.1s
+d 0.3 seed  8  max_epochs  epochs  20001  loss 5.31e-07  resid max 1.90e-03  804.8s
+d 0.3 seed 12  max_epochs  epochs  20001  loss 1.61e-06  resid max 3.36e-03  750.9s
+d 0.3 seed 11  max_epochs  epochs  20001  loss 4.97e-07  resid max 1.62e-03  774.7s
+d 0.3 seed 10  max_epochs  epochs  20001  loss 7.83e-07  resid max 2.12e-03  806.7s
+d 0.3 seed 13  max_epochs  epochs  20001  loss 9.17e-07  resid max 2.43e-03  801.5s
+d 0.3 seed 14  max_epochs  epochs  20001  loss 4.27e-07  resid max 1.56e-03  734.5s
+d 0.3 seed 15  max_epochs  epochs  20001  loss 8.20e-07  resid max 2.06e-03  627.2s
+d 0.3 seed 16  max_epochs  epochs  20001  loss 4.66e-07  resid max 1.80e-03  638.5s
+d 0.3 seed 18  max_epochs  epochs  20001  loss 6.26e-07  resid max 1.97e-03  719.4s
+d 0.3 seed 17  max_epochs  epochs  20001  loss 6.21e-07  resid max 2.02e-03  757.5s
+d 0.3 seed 19  max_epochs  epochs  20001  loss 6.87e-07  resid max 1.95e-03  725.9s
+d 0.3 seed 20  max_epochs  epochs  20001  loss 5.34e-07  resid max 1.77e-03  741.8s
+d 0.3 seed 21  max_epochs  epochs  20001  loss 8.87e-07  resid max 2.12e-03  734.5s
+d 0.3 seed 22  max_epochs  epochs  20001  loss 6.69e-07  resid max 2.14e-03  538.9s
+d 0.3 seed 23  max_epochs  epochs  20001  loss 7.23e-07  resid max 2.02e-03  414.4s
+d 0.3 seed 24  max_epochs  epochs  20001  loss 7.53e-07  resid max 2.22e-03  379.9s
+wrote figures/stochastic_d_sweep_br.pdf
+[09-30 05:05:02] Fig 15: stoch d=0.1 beta=0.25 (heavy, 30x15 grid)
+25 jobs to run, 8 workers, writing /home/mahdiebk/projects/hyperbolic_BR/experiments_parallel/../results/hyperbolic_stochastic/stochastic_summary_d_01_beta025_br.csv
+br   seed  1  max_epochs  epochs  20001  loss 1.51e-07  resid max 1.22e-03  1838.3s
+br   seed  4  max_epochs  epochs  20001  loss 4.27e-07  resid max 1.92e-03  1858.5s
+br   seed  5  max_epochs  epochs  20001  loss 2.60e-07  resid max 1.55e-03  2046.9s
+br   seed  0  max_epochs  epochs  20001  loss 2.25e-07  resid max 1.48e-03  2122.2s
+br   seed  6  max_epochs  epochs  20001  loss 2.43e-07  resid max 1.67e-03  2147.4s
+br   seed  3  max_epochs  epochs  20001  loss 2.65e-07  resid max 1.67e-03  2270.8s
+br   seed  2  max_epochs  epochs  20001  loss 1.81e-07  resid max 1.37e-03  3727.1s
+br   seed  7  max_epochs  epochs  20001  loss 2.95e-07  resid max 1.63e-03  3749.2s
+br   seed  8  max_epochs  epochs  20001  loss 2.40e-07  resid max 1.66e-03  1921.3s
+br   seed  9  max_epochs  epochs  20001  loss 2.60e-07  resid max 1.60e-03  1928.8s
+br   seed 10  max_epochs  epochs  20001  loss 2.16e-06  resid max 1.74e-03  1965.9s
+br   seed 11  max_epochs  epochs  20001  loss 2.64e-07  resid max 1.57e-03  2289.3s
+br   seed 12  max_epochs  epochs  20001  loss 3.22e-07  resid max 2.25e-03  2339.3s
+br   seed 13  max_epochs  epochs  20001  loss 2.78e-07  resid max 1.61e-03  2304.2s
+br   seed 14  max_epochs  epochs  20001  loss 1.66e-07  resid max 1.38e-03  1805.3s
+br   seed 15  max_epochs  epochs  20001  loss 1.87e-07  resid max 1.42e-03  1856.1s
+br   seed 16  max_epochs  epochs  20001  loss 2.63e-07  resid max 1.87e-03  1853.2s
+br   seed 17  max_epochs  epochs  20001  loss 1.40e-07  resid max 1.23e-03  1874.3s
+br   seed 18  max_epochs  epochs  20001  loss 2.38e-07  resid max 1.49e-03  2107.5s
+br   seed 19  max_epochs  epochs  20001  loss 2.26e-07  resid max 1.58e-03  1955.5s
+br   seed 20  max_epochs  epochs  20001  loss 2.52e-07  resid max 1.41e-03  2015.5s
+br   seed 21  max_epochs  epochs  20001  loss 1.69e-07  resid max 1.41e-03  2052.2s
+br   seed 24  max_epochs  epochs  20001  loss 2.56e-07  resid max 2.04e-03  1327.9s
+br   seed 23  max_epochs  epochs  20001  loss 2.19e-07  resid max 1.52e-03  1335.3s
+br   seed 22  max_epochs  epochs  20001  loss 3.59e-07  resid max 2.16e-03  1893.0s
+d = 0.1, beta = 0.25: wrote figures/stochastic_d_01_beta025_br.pdf
+[09-30 07:08:59] === DONE overnight batch ===

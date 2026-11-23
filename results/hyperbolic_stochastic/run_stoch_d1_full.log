@@ -1,0 +1,26 @@
+25 jobs to run, 8 workers, writing /home/mahdiebk/projects/hyperbolic_BR/experiments_parallel/../results/hyperbolic_stochastic/stochastic_summary_d_1_full.csv
+full seed  3  converged   epochs  10308  loss 1.00e-07  rel err max 7.47e-01  747.0s
+full seed  7  converged   epochs  10240  loss 1.00e-07  rel err max 7.73e-01  812.4s
+full seed  0  converged   epochs  11367  loss 9.99e-08  rel err max 8.13e-01  841.2s
+full seed  5  converged   epochs  11367  loss 1.00e-07  rel err max 7.90e-01  887.7s
+full seed  2  converged   epochs  11726  loss 9.95e-08  rel err max 8.14e-01  930.1s
+full seed  1  converged   epochs  11672  loss 1.00e-07  rel err max 8.08e-01  946.1s
+full seed  6  converged   epochs  16280  loss 1.00e-07  rel err max 7.92e-01  1344.8s
+full seed  4  converged   epochs  18614  loss 1.00e-07  rel err max 7.64e-01  1513.6s
+full seed  8  converged   epochs  11570  loss 1.00e-07  rel err max 7.93e-01  914.5s
+full seed 12  converged   epochs  10186  loss 1.00e-07  rel err max 8.38e-01  811.6s
+full seed 10  converged   epochs  12255  loss 1.00e-07  rel err max 7.76e-01  1053.7s
+full seed  9  converged   epochs  14297  loss 1.00e-07  rel err max 7.74e-01  1174.8s
+full seed 13  converged   epochs  14391  loss 9.99e-08  rel err max 7.67e-01  1128.8s
+full seed 11  converged   epochs  15155  loss 9.99e-08  rel err max 8.34e-01  1249.8s
+full seed 14  converged   epochs  10672  loss 1.00e-07  rel err max 2.87e-03  854.8s
+full seed 15  converged   epochs   9834  loss 1.00e-07  rel err max 7.75e-01  709.9s
+full seed 17  converged   epochs   9036  loss 1.00e-07  rel err max 7.80e-01  671.6s
+full seed 16  converged   epochs  11072  loss 1.00e-07  rel err max 7.70e-01  769.6s
+full seed 18  converged   epochs  10645  loss 1.00e-07  rel err max 7.54e-01  784.0s
+full seed 19  converged   epochs  11639  loss 1.00e-07  rel err max 7.54e-01  799.7s
+full seed 20  converged   epochs  13038  loss 9.99e-08  rel err max 3.13e-03  837.7s
+full seed 21  converged   epochs  12714  loss 1.00e-07  rel err max 8.33e-01  784.5s
+full seed 24  converged   epochs   8928  loss 1.00e-07  rel err max 7.85e-01  519.6s
+full seed 22  converged   epochs  14064  loss 1.00e-07  rel err max 7.86e-01  786.6s
+full seed 23  converged   epochs  15850  loss 1.00e-07  rel err max 8.04e-01  789.8s

@@ -1,0 +1,26 @@
+phase A: mu search, 200 fits, 8 workers
+  nodes  7: best mu = 0.001 (median val resid 8.08e-06)
+  nodes 17: best mu = 0.001 (median val resid 2.09e-06)
+  nodes 31: best mu = 0.01 (median val resid 1.76e-05)
+  nodes 49: best mu = 1 (median val resid 5.20e-01)
+phase B: final fits at chosen mu, 20 fits
+spline n= 7 mu=0.001 seed 1  max_epochs  resid max 8.52e-03  118.3s
+spline n= 7 mu=0.001 seed 4  max_epochs  resid max 9.19e-03  119.6s
+spline n=17 mu=0.001 seed 1  max_epochs  resid max 7.26e-03  123.0s
+spline n= 7 mu=0.001 seed 2  max_epochs  resid max 9.51e-03  128.2s
+spline n= 7 mu=0.001 seed 0  max_epochs  resid max 8.87e-03  129.0s
+spline n= 7 mu=0.001 seed 3  max_epochs  resid max 8.49e-03  129.2s
+spline n=17 mu=0.001 seed 0  max_epochs  resid max 7.26e-03  130.9s
+spline n=17 mu=0.001 seed 2  max_epochs  resid max 7.26e-03  132.8s
+spline n=17 mu=0.001 seed 3  max_epochs  resid max 7.34e-03  112.8s
+spline n=17 mu=0.001 seed 4  max_epochs  resid max 7.41e-03  113.4s
+spline n=31 mu=0.01 seed 0  max_epochs  resid max 1.44e-02  123.4s
+spline n=31 mu=0.01 seed 4  max_epochs  resid max 1.44e-02  116.9s
+spline n=31 mu=0.01 seed 1  max_epochs  resid max 1.45e-02  121.8s
+spline n=31 mu=0.01 seed 2  max_epochs  resid max 1.43e-02  122.7s
+spline n=31 mu=0.01 seed 3  max_epochs  resid max 1.44e-02  122.7s
+spline n=49 mu=1 seed 0  max_epochs  resid max 1.06e+00  124.4s
+spline n=49 mu=1 seed 1  max_epochs  resid max 1.02e+00   81.7s
+spline n=49 mu=1 seed 2  max_epochs  resid max 9.83e-01   79.7s
+spline n=49 mu=1 seed 4  max_epochs  resid max 9.54e-01   69.4s
+spline n=49 mu=1 seed 3  max_epochs  resid max 9.63e-01   71.4s

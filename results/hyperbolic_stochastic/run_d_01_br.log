@@ -1,0 +1,26 @@
+25 jobs to run, 8 workers, writing /home/mahdiebk/projects/hyperbolic_BR/experiments_parallel/../results/hyperbolic_stochastic/stochastic_summary_d_01_br.csv
+br   seed  7  converged   epochs  10477  loss 1.00e-07  resid max 4.02e-03  460.4s
+br   seed  1  converged   epochs  11390  loss 1.00e-07  resid max 3.21e-03  542.2s
+br   seed  3  converged   epochs  12168  loss 1.00e-07  resid max 2.78e-03  566.0s
+br   seed  5  converged   epochs  12540  loss 1.00e-07  resid max 2.23e-03  570.5s
+br   seed  2  converged   epochs  12764  loss 1.00e-07  resid max 3.07e-03  621.3s
+br   seed  6  converged   epochs  12496  loss 9.97e-08  resid max 2.99e-03  626.2s
+br   seed  4  converged   epochs  12708  loss 1.00e-07  resid max 2.44e-03  639.7s
+br   seed  0  converged   epochs  13594  loss 1.00e-07  resid max 3.07e-03  659.4s
+br   seed  8  converged   epochs  11676  loss 9.99e-08  resid max 3.28e-03  534.0s
+br   seed  9  converged   epochs  12435  loss 1.00e-07  resid max 3.28e-03  587.7s
+br   seed 15  converged   epochs  10852  loss 9.99e-08  resid max 3.54e-03  542.3s
+br   seed 12  converged   epochs  12356  loss 9.94e-08  resid max 2.84e-03  615.2s
+br   seed 11  converged   epochs  13400  loss 1.00e-07  resid max 2.90e-03  702.5s
+br   seed 10  converged   epochs  13788  loss 1.00e-07  resid max 3.10e-03  744.1s
+br   seed 13  converged   epochs  14202  loss 1.00e-07  resid max 2.98e-03  695.4s
+br   seed 14  converged   epochs  14360  loss 9.99e-08  resid max 2.25e-03  810.1s
+br   seed 16  converged   epochs  11397  loss 1.00e-07  resid max 4.13e-03  569.3s
+br   seed 17  converged   epochs  11546  loss 1.00e-07  resid max 3.14e-03  640.3s
+br   seed 20  converged   epochs  11445  loss 1.00e-07  resid max 2.95e-03  608.7s
+br   seed 22  converged   epochs  11995  loss 1.00e-07  resid max 3.24e-03  589.9s
+br   seed 18  converged   epochs  13210  loss 1.00e-07  resid max 2.80e-03  712.8s
+br   seed 21  converged   epochs  13329  loss 1.00e-07  resid max 2.80e-03  615.9s
+br   seed 19  converged   epochs  13577  loss 1.00e-07  resid max 2.76e-03  702.8s
+br   seed 23  converged   epochs  11452  loss 9.98e-08  resid max 3.58e-03  508.6s
+br   seed 24  converged   epochs  13072  loss 1.00e-07  resid max 2.28e-03  411.3s

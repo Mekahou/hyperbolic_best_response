@@ -1,0 +1,17 @@
+16 jobs to run, 8 workers, writing /home/mahdiebk/projects/hyperbolic_BR/experiments_parallel/../results/hyperbolic_stochastic/stochastic_summary_d_1_br.csv
+br   seed 12  converged   epochs  12115  loss 1.00e-07  rel err max 2.73e-03  617.9s
+br   seed 14  converged   epochs  13104  loss 1.00e-07  rel err max 2.74e-03  628.0s
+br   seed 16  converged   epochs  13335  loss 9.92e-08  rel err max 2.38e-03  663.5s
+br   seed 10  converged   epochs  14496  loss 9.97e-08  rel err max 2.51e-03  696.6s
+br   seed 11  converged   epochs  16247  loss 1.00e-07  rel err max 3.11e-03  846.0s
+br   seed 15  converged   epochs  16687  loss 1.00e-07  rel err max 2.84e-03  868.7s
+br   seed  9  converged   epochs  17629  loss 1.00e-07  rel err max 2.70e-03  897.9s
+br   seed 13  converged   epochs  17223  loss 1.00e-07  rel err max 2.77e-03  905.6s
+br   seed 18  converged   epochs  13454  loss 1.00e-07  rel err max 2.31e-03  737.9s
+br   seed 17  converged   epochs  15240  loss 1.00e-07  rel err max 2.84e-03  912.7s
+br   seed 19  converged   epochs  14547  loss 1.00e-07  rel err max 2.65e-03  900.4s
+br   seed 21  converged   epochs  12373  loss 1.00e-07  rel err max 3.09e-03  770.4s
+br   seed 24  converged   epochs  12231  loss 9.99e-08  rel err max 2.75e-03  733.0s
+br   seed 20  converged   epochs  17042  loss 9.99e-08  rel err max 3.43e-03  944.3s
+br   seed 23  converged   epochs  15841  loss 9.93e-08  rel err max 1.62e-03  811.7s
+br   seed 22  converged   epochs  16403  loss 9.99e-08  rel err max 2.81e-03  842.5s

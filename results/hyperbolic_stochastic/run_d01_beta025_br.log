@@ -1,0 +1,26 @@
+25 jobs to run, 8 workers, writing /home/mahdiebk/projects/hyperbolic_BR/experiments_parallel/../results/hyperbolic_stochastic/stochastic_summary_d_01_beta025_br.csv
+br   seed  6  max_epochs  epochs  20001  loss 1.52e-07  resid max 9.25e-04  715.0s
+br   seed  5  max_epochs  epochs  20001  loss 1.25e-07  resid max 8.42e-04  760.6s
+br   seed  1  max_epochs  epochs  20001  loss 2.55e-07  resid max 1.96e-03  787.7s
+br   seed  4  max_epochs  epochs  20001  loss 1.83e-07  resid max 1.15e-03  814.9s
+br   seed  2  max_epochs  epochs  20001  loss 3.01e-07  resid max 1.54e-03  821.8s
+br   seed  0  max_epochs  epochs  20001  loss 1.77e-07  resid max 1.06e-03  838.7s
+br   seed  7  max_epochs  epochs  20001  loss 1.47e-07  resid max 1.00e-03  840.1s
+br   seed  3  max_epochs  epochs  20001  loss 1.24e-07  resid max 1.04e-03  841.7s
+br   seed  8  converged   epochs  19967  loss 1.00e-07  resid max 8.11e-04  708.6s
+br   seed  9  max_epochs  epochs  20001  loss 1.14e-07  resid max 1.01e-03  777.6s
+br   seed 11  max_epochs  epochs  20001  loss 1.07e-07  resid max 9.89e-04  730.6s
+br   seed 10  max_epochs  epochs  20001  loss 1.15e-07  resid max 1.01e-03  764.7s
+br   seed 15  converged   epochs  18791  loss 1.00e-07  resid max 9.71e-04  732.1s
+br   seed 13  max_epochs  epochs  20001  loss 1.88e-07  resid max 1.38e-03  747.2s
+br   seed 12  max_epochs  epochs  20001  loss 2.05e-07  resid max 1.12e-03  777.0s
+br   seed 14  max_epochs  epochs  20001  loss 1.12e-07  resid max 8.92e-04  772.7s
+br   seed 16  max_epochs  epochs  20001  loss 1.15e-07  resid max 8.25e-04  685.2s
+br   seed 20  converged   epochs  18757  loss 1.00e-07  resid max 9.40e-04  672.5s
+br   seed 18  max_epochs  epochs  20001  loss 6.28e-07  resid max 1.81e-03  713.5s
+br   seed 19  converged   epochs  19521  loss 9.98e-08  resid max 8.43e-04  723.3s
+br   seed 17  max_epochs  epochs  20001  loss 1.11e-07  resid max 7.97e-04  738.5s
+br   seed 21  max_epochs  epochs  20001  loss 4.35e-07  resid max 2.08e-03  703.1s
+br   seed 22  converged   epochs  19025  loss 1.00e-07  resid max 9.56e-04  691.9s
+br   seed 23  max_epochs  epochs  20001  loss 1.52e-07  resid max 1.04e-03  691.5s
+br   seed 24  max_epochs  epochs  20001  loss 1.68e-07  resid max 1.05e-03  295.0s

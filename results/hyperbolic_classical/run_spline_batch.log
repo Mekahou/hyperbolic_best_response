@@ -1,0 +1,53 @@
+[09-30 01:15:27] === START classical spline batch ===
+[09-30 01:15:27] Fig 7: plain cubic spline
+20 jobs to run, 4 workers, writing /home/mahdiebk/projects/hyperbolic_BR/experiments_parallel/../results/hyperbolic_classical/classical_summary_spline_br.csv
+spline n= 7 seed 3  max_epochs  epochs  20001  loss 2.88e-05  resid max 1.04e-02  233.7s
+spline n= 7 seed 1  max_epochs  epochs  20001  loss 3.19e-05  resid max 8.48e-03  305.1s
+spline n= 7 seed 0  max_epochs  epochs  20001  loss 2.60e-05  resid max 1.15e-02  316.6s
+spline n= 7 seed 2  max_epochs  epochs  20001  loss 2.69e-05  resid max 1.02e-02  342.4s
+spline n= 7 seed 4  max_epochs  epochs  20001  loss 3.70e-05  resid max 1.08e-02  229.6s
+spline n=17 seed 0  max_epochs  epochs  20001  loss 1.95e+00  resid max nan  223.1s
+spline n=17 seed 1  max_epochs  epochs  20001  loss 1.69e+00  resid max nan  253.5s
+spline n=17 seed 3  max_epochs  epochs  20001  loss 1.94e+00  resid max nan  169.0s
+spline n=17 seed 2  max_epochs  epochs  20001  loss 2.00e+00  resid max nan  319.0s
+spline n=17 seed 4  max_epochs  epochs  20001  loss 7.39e-02  resid max 8.26e-01  266.9s
+spline n=31 seed 1  max_epochs  epochs  20001  loss 3.51e+00  resid max nan  257.9s
+spline n=31 seed 0  max_epochs  epochs  20001  loss 3.30e+00  resid max nan  333.0s
+spline n=31 seed 2  max_epochs  epochs  20001  loss 5.52e+00  resid max nan  262.3s
+spline n=31 seed 3  max_epochs  epochs  20001  loss 3.49e+00  resid max nan  239.7s
+spline n=31 seed 4  max_epochs  epochs  20001  loss 3.12e+00  resid max nan  235.3s
+spline n=49 seed 0  max_epochs  epochs  20001  loss 7.40e-01  resid max nan  238.8s
+spline n=49 seed 1  max_epochs  epochs  20001  loss 1.80e+00  resid max nan  374.3s
+spline n=49 seed 4  max_epochs  epochs  20001  loss 1.05e+00  resid max nan  239.3s
+spline n=49 seed 3  max_epochs  epochs  20001  loss 9.14e-01  resid max nan  280.9s
+spline n=49 seed 2  max_epochs  epochs  20001  loss 6.58e-01  resid max nan  376.6s
+wrote figures/classical_spline_d01_br.pdf
+[09-30 01:39:16] Fig 8: Sobolev-regularized spline (mu search + final)
+phase A: mu search, 200 fits, 4 workers
+  nodes  7: best mu = 0 (median val resid 2.37e-02)
+  nodes 17: best mu = 0.01 (median val resid 3.19e-02)
+  nodes 31: best mu = 0.01 (median val resid 6.54e-02)
+  nodes 49: best mu = 0.1 (median val resid 8.38e-01)
+phase B: final fits at chosen mu, 20 fits
+spline n= 7 mu=0 seed 0  max_epochs  resid max 1.15e-02  157.4s
+spline n= 7 mu=0 seed 1  max_epochs  resid max 8.48e-03  246.8s
+spline n= 7 mu=0 seed 2  max_epochs  resid max 1.02e-02  273.3s
+spline n= 7 mu=0 seed 3  max_epochs  resid max 1.04e-02  277.9s
+spline n= 7 mu=0 seed 4  max_epochs  resid max 1.08e-02  149.8s
+spline n=17 mu=0.01 seed 0  max_epochs  resid max 1.48e-02  165.1s
+spline n=17 mu=0.01 seed 1  max_epochs  resid max 1.48e-02  149.3s
+spline n=17 mu=0.01 seed 2  max_epochs  resid max 1.48e-02  145.9s
+spline n=17 mu=0.01 seed 3  max_epochs  resid max 1.48e-02  130.1s
+spline n=17 mu=0.01 seed 4  max_epochs  resid max 1.48e-02   94.5s
+spline n=31 mu=0.01 seed 0  max_epochs  resid max 1.44e-02   94.9s
+spline n=31 mu=0.01 seed 1  max_epochs  resid max 1.45e-02   93.9s
+spline n=31 mu=0.01 seed 2  max_epochs  resid max 1.43e-02   89.1s
+spline n=31 mu=0.01 seed 3  max_epochs  resid max 1.44e-02   81.9s
+spline n=31 mu=0.01 seed 4  max_epochs  resid max 1.44e-02   81.9s
+spline n=49 mu=0.1 seed 0  max_epochs  resid max nan   84.3s
+spline n=49 mu=0.1 seed 1  max_epochs  resid max nan   80.9s
+spline n=49 mu=0.1 seed 2  max_epochs  resid max 3.43e-01  179.3s
+spline n=49 mu=0.1 seed 4  max_epochs  resid max 3.21e-01  216.2s
+spline n=49 mu=0.1 seed 3  max_epochs  resid max 3.31e-01  238.8s
+wrote figures/sobolev_spline_d01_br.pdf
+[09-30 02:32:03] === DONE classical spline batch ===

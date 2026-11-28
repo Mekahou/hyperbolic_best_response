@@ -59,7 +59,7 @@ for j, w in enumerate(widths):
         axL.plot(k, row, color="tab:blue", lw=0.9, alpha=0.6,
                  label="approximate policies" if i == 0 else None)
     axL.plot(k, k, "--", color="0.6", lw=1.2, label="45-degree line")
-    axL.set_title(f"width {w}  ({n_params(w):,} parameters)")
+    axL.set_title(f"{w} units  ({n_params(w):,} parameters)")
     axL.set_xlim(k.min(), k.max())
 
     for row in Rmat:
